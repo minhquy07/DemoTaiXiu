@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="vi">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>3 Xúc Xắc — Tài / Xỉu</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <main class="container">
+        <h1>3 Xúc Xắc — Tài / Xỉu</h1>
+
+        <section class="controls card">
+            <div class="bet-row">
+                <label><input type="radio" name="bet" value="tai" checked> Tài (tổng > 11)</label>
+                <label><input type="radio" name="bet" value="xiu"> Xỉu (tổng < 11)</label>
+            </div>
+
+            <div class="actions">
+                <button id="rollBtn">Lắc 3 xúc xắc</button>
+                <button id="autoBtn" class="secondary">Tự động 10 lần</button>
+                <button id="resetBtn" class="secondary">Reset</button>
+            </div>
+
+            <div class="result" id="resultArea" aria-live="polite">Chưa có kết quả</div>
+        </section>
+
+        <section class="dice-area card">
+            <div class="dice" id="diceContainer">
+                <!-- dice inserted here -->
+            </div>
+            <div class="sum" id="sumArea">Tổng: —</div>
+        </section>
+
+        <section class="history card">
+            <h2>Lịch sử (mới nhất ở trên)</h2>
+            <div id="historyList">Chưa có lượt nào</div>
+        </section>
+
+        <footer class="muted">Ghi chú: Tài nếu tổng > 11, Xỉu nếu tổng
+            < 11, còn=11 là Hòa.</footer>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
